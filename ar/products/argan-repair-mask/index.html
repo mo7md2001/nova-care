@@ -7,53 +7,284 @@
     <link rel="canonical" href="https://mo7md2001.github.io/nova-care/ar/products/argan-repair-mask/"><title>
       قناع إصلاح الأرغان · NOVA CARE</title><script>window.NOVA_CARE = {"locale": "ar", "dir": "rtl", "base": "/nova-care/ar/", "cartUrl": "/nova-care/ar/cart/", "altUrl": "/nova-care/ar/", "products": {"variant-silk-repair-shampoo": {"title": "شامبو إصلاح الحرير", "price": 32.0, "url": "/nova-care/ar/products/silk-repair-shampoo/", "image": "/nova-care/assets/img/product-silk-repair-shampoo.svg"}, "variant-scalp-balance-shampoo": {"title": "شامبو توازن فروة الرأس", "price": 28.0, "url": "/nova-care/ar/products/scalp-balance-shampoo/", "image": "/nova-care/assets/img/product-scalp-balance-shampoo.svg"}, "variant-hydra-silk-conditioner": {"title": "بلسم الترطيب الحريري", "price": 34.0, "url": "/nova-care/ar/products/hydra-silk-conditioner/", "image": "/nova-care/assets/img/product-hydra-silk-conditioner.svg"}, "variant-bond-rescue-conditioner": {"title": "بلسم إنقاذ الروابط", "price": 36.0, "url": "/nova-care/ar/products/bond-rescue-conditioner/", "image": "/nova-care/assets/img/product-bond-rescue-conditioner.svg"}, "variant-argan-repair-mask": {"title": "قناع إصلاح الأرغان", "price": 42.0, "url": "/nova-care/ar/products/argan-repair-mask/", "image": "/nova-care/assets/img/product-argan-repair-mask.svg"}, "variant-protein-bond-treatment": {"title": "علاج البروتين للروابط", "price": 45.0, "url": "/nova-care/ar/products/protein-bond-treatment/", "image": "/nova-care/assets/img/product-protein-bond-treatment.svg"}, "variant-growth-serum": {"title": "سيروم النمو", "price": 54.0, "url": "/nova-care/ar/products/growth-serum/", "image": "/nova-care/assets/img/product-growth-serum.svg"}, "variant-shine-oil-elixir": {"title": "إكسير لمعان الزيت", "price": 38.0, "url": "/nova-care/ar/products/shine-oil-elixir/", "image": "/nova-care/assets/img/product-shine-oil-elixir.svg"}}, "str": {"cartCount": "السلة ({{ count }})", "cartTitle": "سلة المشتريات", "cartEmpty": "سلة المشتريات فارغة حالياً.", "subtotal": "الإجمالي الفرعي", "update": "تحديث السلة", "checkout": "إتمام الطلب", "colProduct": "المنتج", "colQty": "الكمية", "colTotal": "الإجمالي", "continue": "متابعة التسوق", "addToCart": "أضف إلى السلة", "added": "أُضيف إلى السلة", "bundleAdded": "أُضيفت الباقة إلى السلة", "discount": "خصم الباقة", "total": "الإجمالي", "checkoutNote": "إتمام الطلب يعمل على Shopify. هذه صفحة سلة الثيم مع بيانات تجريبية، ولا يتم إنشاء طلب.", "formNote": "هذا النموذج جزء من الثيم. الإرسال يحتاج Shopify.", "langLabel": "English", "remove": "إزالة"}};</script>
     <style>
-/* Demo shell styles. Not part of the Shopify theme: this is the notice bar, the
-   language switch and the sample-cart UI that the shim adds around it. */
+/* Demo shell styles. Not part of the Shopify theme: this is the notice strip, the
+   storefront header, the language switch and the sample-cart UI that the shim adds
+   around the theme's own sections. */
+
+:root {
+  --nc-cream: #f7f1e3;
+  --nc-cream-2: #f2ead7;
+  --nc-forest: #14532d;
+  --nc-forest-2: #1f7a46;
+  --nc-ink: #1e2a22;
+  --nc-line: rgba(20, 83, 45, .14);
+}
+
+/* ---------- notice strip ---------- */
 .nc-demo {
-  background: #0f172a;
-  color: #e8eef7;
-  font: 400 0.82rem/1.45 Inter, "Noto Sans Arabic", Arial, sans-serif;
-  padding: .5rem 0;
+  background: var(--nc-cream-2);
+  color: var(--nc-ink);
+  border-bottom: 1px solid var(--nc-line);
+  padding: .42rem 0;
+  font: 400 .78rem/1.5 Inter, "Noto Sans Arabic", Arial, sans-serif;
 }
 .nc-demo__inner {
   width: min(1200px, calc(100% - 2rem));
   margin-inline: auto;
   display: flex;
-  gap: .7rem;
+  gap: .55rem;
   align-items: baseline;
   flex-wrap: wrap;
 }
 .nc-demo__tag {
   flex: 0 0 auto;
-  background: #14532d;
-  color: #f7f1e3;
+  background: var(--nc-forest);
+  color: var(--nc-cream);
   border-radius: 999px;
-  padding: .1rem .55rem;
+  padding: .1rem .5rem;
   font-weight: 700;
-  letter-spacing: .04em;
+  letter-spacing: .1em;
   text-transform: uppercase;
-  font-size: .7rem;
+  font-size: .6rem;
 }
-.nc-demo p { margin: 0; opacity: .92; }
+.nc-demo p { margin: 0; opacity: .9; }
 
-.nc-lang {
-  border: 1px solid var(--color-border, #e2e8f0);
-  border-radius: 999px;
-  padding: .15rem .6rem;
+/* ---------- announcement bar (theme section, dressed in the brand green) ---------- */
+.announcement-bar {
+  letter-spacing: .04em;
+  font-size: .8rem;
   font-weight: 600;
-  color: var(--color-primary, #14532d);
+  padding: .6rem 0;
+}
+.announcement-bar p { margin: 0; }
+
+/* ---------- header ---------- */
+.nc-h {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: #fffdf8;
+  border-bottom: 1px solid var(--nc-line);
+}
+.nc-h__inner {
+  display: flex;
+  align-items: center;
+  gap: 1.05rem;
+  min-height: 78px;
+}
+.nc-h__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  flex: 0 0 auto;
+}
+.nc-h__mark { width: 38px; height: 38px; flex: 0 0 auto; display: block; }
+.nc-h__wordmark {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-flex;
+  align-items: baseline;
+  gap: .38rem;
+  color: var(--nc-forest);
+  font-size: 1.06rem;
+  line-height: 1;
   white-space: nowrap;
 }
+.nc-h__word-a { font-weight: 800; letter-spacing: .22em; }
+.nc-h__word-b { font-weight: 400; letter-spacing: .26em; }
 
+/* nav: one row, overflow lands in the More menu */
+.nc-nav {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .1rem;
+}
+.nc-nav__list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .1rem;
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nc-nav__item { flex: 0 0 auto; }
+.nc-nav__link {
+  display: inline-block;
+  padding: .5rem .5rem;
+  font-size: .875rem;
+  font-weight: 600;
+  color: #33413a;
+  white-space: nowrap;
+  border-radius: 999px;
+  transition: color .15s ease, background .15s ease;
+}
+.nc-nav__link:hover,
+.nc-nav__link:focus-visible { color: var(--nc-forest); background: rgba(20, 83, 45, .07); }
+.nc-nav__more-wrap { position: relative; flex: 0 0 auto; }
+.nc-nav__more {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .5rem .75rem;
+  border: 1px solid var(--nc-line);
+  border-radius: 999px;
+  background: #fff;
+  color: #33413a;
+  font: 600 .88rem/1 Inter, "Noto Sans Arabic", Arial, sans-serif;
+  cursor: pointer;
+}
+.nc-nav__more:hover { color: var(--nc-forest); border-color: rgba(20, 83, 45, .3); }
+.nc-nav__more[hidden] { display: none; }
+.nc-nav__chev { width: 10px; height: 7px; }
+.nc-nav__more[aria-expanded="true"] .nc-nav__chev { transform: rotate(180deg); }
+.nc-nav__menu {
+  position: absolute;
+  top: calc(100% + .55rem);
+  inset-inline-end: 0;
+  min-width: 13.5rem;
+  margin: 0;
+  padding: .4rem;
+  list-style: none;
+  background: #fffdf8;
+  border: 1px solid var(--nc-line);
+  border-radius: 14px;
+  box-shadow: 0 20px 44px rgba(15, 23, 42, .14);
+  display: none;
+  z-index: 50;
+}
+.nc-nav__menu.is-open { display: block; }
+.nc-nav__menu .nc-nav__item { display: block; }
+.nc-nav__menu .nc-nav__link { display: block; padding: .55rem .7rem; border-radius: 10px; }
+
+/* actions */
+.nc-actions {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  flex: 0 0 auto;
+}
+.nc-icon {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--nc-line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--nc-forest);
+  transition: background .15s ease, color .15s ease, border-color .15s ease;
+}
+.nc-icon:hover { background: var(--nc-forest); color: var(--nc-cream); border-color: var(--nc-forest); }
+.nc-icon svg { width: 19px; height: 19px; display: block; }
+.nc-cart-count {
+  position: absolute;
+  top: -4px;
+  inset-inline-end: -4px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  border-radius: 999px;
+  border: 2px solid #fffdf8;
+  background: var(--nc-forest);
+  color: var(--nc-cream);
+  font: 700 .68rem/16px Inter, "Noto Sans Arabic", Arial, sans-serif;
+  text-align: center;
+}
+.nc-cart-count.is-empty { display: none; }
+
+.nc-lang {
+  border: 1px solid var(--nc-line);
+  border-radius: 999px;
+  background: #fff;
+  padding: .45rem .7rem;
+  font: 600 .8rem/1 Inter, "Noto Sans Arabic", Arial, sans-serif;
+  color: var(--nc-forest);
+  white-space: nowrap;
+}
+.nc-lang:hover { background: var(--nc-forest); color: var(--nc-cream); }
+
+/* burger + mobile drawer */
+.nc-burger {
+  display: none;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4px;
+  border: 1px solid var(--nc-line);
+  border-radius: 999px;
+  background: #fff;
+  cursor: pointer;
+}
+.nc-burger span { display: block; width: 16px; height: 1.8px; background: var(--nc-forest); border-radius: 2px; transition: transform .18s ease, opacity .18s ease; }
+.nc-burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(5.8px) rotate(45deg); }
+.nc-burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.nc-burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-5.8px) rotate(-45deg); }
+
+.nc-mobile-nav {
+  border-top: 1px solid var(--nc-line);
+  background: #fffdf8;
+  padding: .35rem 1rem 1rem;
+}
+.nc-mobile-nav[hidden] { display: none; }
+.nc-mobile-nav__list { list-style: none; margin: 0; padding: 0; }
+.nc-mobile-nav__link {
+  display: block;
+  padding: .8rem .25rem;
+  border-bottom: 1px solid var(--nc-line);
+  font-size: .98rem;
+  font-weight: 600;
+  color: #24312a;
+}
+.nc-mobile-nav__link:hover { color: var(--nc-forest); }
+.nc-mobile-nav__search {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  margin-top: .85rem;
+  padding: .6rem 1rem;
+  border-radius: 999px;
+  background: var(--nc-forest);
+  color: var(--nc-cream);
+  font-weight: 600;
+  font-size: .9rem;
+}
+.nc-mobile-nav__search svg { width: 16px; height: 16px; }
+
+@media (max-width: 960px) {
+  .nc-nav { display: none; }
+  .nc-burger { display: inline-flex; }
+  .nc-h__inner { min-height: 66px; gap: .75rem; }
+  .nc-h__mark { width: 32px; height: 32px; }
+  .nc-h__wordmark { font-size: .96rem; }
+  .nc-actions { margin-inline-start: auto; }
+  .nc-actions .nc-icon:not(.nc-icon--cart) { display: none; }
+}
+@media (max-width: 420px) {
+  .nc-h__wordmark { font-size: .88rem; gap: .3rem; }
+  .nc-icon, .nc-burger { width: 38px; height: 38px; }
+}
+
+/* ---------- sample cart UI ---------- */
 .nc-toast {
   position: fixed;
   inset-block-end: 1.2rem;
   inset-inline-end: 1.2rem;
-  background: #14532d;
-  color: #f7f1e3;
+  background: var(--nc-forest);
+  color: var(--nc-cream);
   padding: .7rem 1.1rem;
   border-radius: 12px;
-  font: 600 0.9rem/1.3 Inter, "Noto Sans Arabic", Arial, sans-serif;
+  font: 600 .9rem/1.3 Inter, "Noto Sans Arabic", Arial, sans-serif;
   box-shadow: 0 10px 30px rgba(15, 23, 42, .25);
   opacity: 0;
   transform: translateY(8px);
@@ -423,21 +654,36 @@ document.addEventListener('DOMContentLoaded', () => {
 
     <a class="skip-link" href="#MainContent">الانتقال إلى المحتوى</a>
 
-    <div class="announcement-bar" style="--bar-bg: #0f172a; --bar-color: #ffffff;">
+    <div class="announcement-bar" style="--bar-bg: #14532d; --bar-color: #f7f1e3;">
     <div class="page-width">
       <p>اشترِ ٢ واحصل على ١ مجاناً · شحن مجاني فوق ٦٠ دولاراً</p>
     </div>
   </div>
-    <header class="site-header">
-  <div class="page-width site-header__inner">
-    <a class="site-header__logo" href="/nova-care/ar/"><span>NOVA CARE</span></a>
+    <header class="nc-h" data-nc-header>
+  <div class="page-width nc-h__inner">
+    <a class="nc-h__logo" href="/nova-care/ar/" aria-label="NOVA CARE">
+      <svg class="nc-h__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#14532d"/><path d="M20 9.6c5.2 2.5 8 6.3 8 10.6 0 4.4-3.2 8-8 10.2-4.8-2.2-8-5.8-8-10.2 0-4.3 2.8-8.1 8-10.6Z" fill="#f7f1e3"/><path d="M20 12.6v14.8" stroke="#14532d" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <span class="nc-h__wordmark"><span class="nc-h__word-a">NOVA</span><span class="nc-h__word-b">CARE</span></span>
+    </a>
 
-    <nav class="site-nav" aria-label="Main menu"><a href="/nova-care/ar/" class="site-nav__link">الرئيسية</a><a href="/nova-care/ar/collections/all/" class="site-nav__link">تسوق الكل</a><a href="/nova-care/ar/collections/shampoo/" class="site-nav__link">شامبو</a><a href="/nova-care/ar/collections/conditioner/" class="site-nav__link">بلسم</a><a href="/nova-care/ar/collections/treatments/" class="site-nav__link">علاجات وأقنعة</a><a href="/nova-care/ar/collections/serums/" class="site-nav__link">سيروم وزيوت</a><a href="/nova-care/ar/#section-builder" class="site-nav__link">الباقات</a><a href="/nova-care/ar/contact/" class="site-nav__link">تواصل</a></nav>
+    <nav class="nc-nav" data-nc-nav aria-label="القائمة الرئيسية">
+      <ul class="nc-nav__list"><li class="nc-nav__item"><a class="nc-nav__link" href="/nova-care/ar/">الرئيسية</a></li><li class="nc-nav__item"><a class="nc-nav__link" href="/nova-care/ar/collections/all/">تسوق الكل</a></li><li class="nc-nav__item"><a class="nc-nav__link" href="/nova-care/ar/collections/shampoo/">شامبو</a></li><li class="nc-nav__item"><a class="nc-nav__link" href="/nova-care/ar/collections/conditioner/">بلسم</a></li><li class="nc-nav__item"><a class="nc-nav__link" href="/nova-care/ar/collections/treatments/">علاجات وأقنعة</a></li><li class="nc-nav__item"><a class="nc-nav__link" href="/nova-care/ar/collections/serums/">سيروم وزيوت</a></li><li class="nc-nav__item"><a class="nc-nav__link" href="/nova-care/ar/#section-builder">الباقات</a></li><li class="nc-nav__item"><a class="nc-nav__link" href="/nova-care/ar/contact/">تواصل</a></li></ul>
+      <div class="nc-nav__more-wrap">
+        <button class="nc-nav__more" type="button" data-nc-more aria-expanded="false" hidden>المزيد<svg class="nc-nav__chev" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5l5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="nc-nav__menu" data-nc-menu></ul>
+      </div>
+    </nav>
 
-    <div class="site-header__actions">
-      <a href="/nova-care/ar/search/" aria-label="Search">بحث</a>
-      <a href="/nova-care/ar/cart/" aria-label="Cart">السلة (0)</a>
+    <div class="nc-actions">
+      <a class="nc-icon" href="/nova-care/ar/search/" aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16.2 16.2 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+      <a class="nc-icon nc-icon--cart" href="/nova-care/ar/cart/" data-nc-cart aria-label="السلة (0)"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.2 8h11.6l-1 12H7.2L6.2 8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.4 8V6.6a2.6 2.6 0 0 1 5.2 0V8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span class="nc-cart-count is-empty" data-nc-cart-count>0</span></a>
+      <button class="nc-burger" type="button" data-nc-burger aria-expanded="false" aria-controls="nc-mobile-nav" aria-label="القائمة الرئيسية"><span></span><span></span><span></span></button>
     </div>
+  </div>
+
+  <div class="nc-mobile-nav" id="nc-mobile-nav" data-nc-mobile-nav hidden>
+    <ul class="nc-mobile-nav__list"><li><a class="nc-mobile-nav__link" href="/nova-care/ar/">الرئيسية</a></li><li><a class="nc-mobile-nav__link" href="/nova-care/ar/collections/all/">تسوق الكل</a></li><li><a class="nc-mobile-nav__link" href="/nova-care/ar/collections/shampoo/">شامبو</a></li><li><a class="nc-mobile-nav__link" href="/nova-care/ar/collections/conditioner/">بلسم</a></li><li><a class="nc-mobile-nav__link" href="/nova-care/ar/collections/treatments/">علاجات وأقنعة</a></li><li><a class="nc-mobile-nav__link" href="/nova-care/ar/collections/serums/">سيروم وزيوت</a></li><li><a class="nc-mobile-nav__link" href="/nova-care/ar/#section-builder">الباقات</a></li><li><a class="nc-mobile-nav__link" href="/nova-care/ar/contact/">تواصل</a></li></ul>
+    <a class="nc-mobile-nav__search" href="/nova-care/ar/search/"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16.2 16.2 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>بحث</span></a>
   </div>
 </header>
 
@@ -536,8 +782,83 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function updateHeader(cart) {
-    var link = document.querySelector('.site-header__actions a[aria-label="Cart"]');
-    if (link && S.cartCount) link.textContent = S.cartCount.replace(/\{\{\s*count\s*\}\}/, count(cart));
+    var n = count(cart);
+    var badge = document.querySelector('[data-nc-cart-count]');
+    if (badge) {
+      badge.textContent = String(n);
+      badge.classList.toggle('is-empty', n === 0);
+    }
+    var link = document.querySelector('[data-nc-cart]') ||
+               document.querySelector('.site-header__actions a[aria-label="Cart"]');
+    if (link) {
+      var label = S.cartCount ? S.cartCount.replace(/\{\{\s*count\s*\}\}/, n) : ('Cart (' + n + ')');
+      link.setAttribute('aria-label', label);
+    }
+  }
+
+  /* Nav on one row: whatever does not fit moves into the More menu. */
+  function setupNav() {
+    var nav = document.querySelector('[data-nc-nav]');
+    if (!nav) return;
+    var list = nav.querySelector('.nc-nav__list');
+    var more = nav.querySelector('[data-nc-more]');
+    var menu = nav.querySelector('[data-nc-menu]');
+    if (!list || !more || !menu) return;
+    var items = Array.prototype.slice.call(list.querySelectorAll('.nc-nav__item'));
+
+    function close() {
+      menu.classList.remove('is-open');
+      more.setAttribute('aria-expanded', 'false');
+    }
+    function reset() {
+      items.forEach(function (it) { list.appendChild(it); });
+      menu.innerHTML = '';
+      more.hidden = true;
+      close();
+    }
+    function distribute() {
+      reset();
+      var guard = 0;
+      while (list.scrollWidth > list.clientWidth + 1 && list.children.length > 1 && guard++ < 20) {
+        menu.insertBefore(list.lastElementChild, menu.firstChild);
+        more.hidden = false;
+      }
+      if (!menu.children.length) more.hidden = true;
+    }
+    distribute();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(distribute);
+    var t;
+    window.addEventListener('resize', function () {
+      clearTimeout(t);
+      t = setTimeout(distribute, 120);
+    });
+    more.addEventListener('click', function () {
+      var open = menu.classList.toggle('is-open');
+      more.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('click', function (e) {
+      if (!nav.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+  }
+
+  function setupBurger() {
+    var btn = document.querySelector('[data-nc-burger]');
+    var panel = document.querySelector('[data-nc-mobile-nav]');
+    if (!btn || !panel) return;
+    btn.addEventListener('click', function () {
+      var open = panel.hidden;
+      panel.hidden = !open;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !panel.hidden) {
+        panel.hidden = true;
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
   }
 
   function addLine(cart, id, qty) {
@@ -550,7 +871,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function injectLang() {
-    var actions = document.querySelector('.site-header__actions');
+    var actions = document.querySelector('.nc-actions') || document.querySelector('.site-header__actions');
     if (!actions || !S.langLabel || !CFG.altUrl) return;
     if (actions.querySelector('.nc-lang')) return;
     var a = document.createElement('a');
@@ -676,6 +997,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.addEventListener('DOMContentLoaded', function () {
     injectLang();
+    setupNav();
+    setupBurger();
     updateHeader(load());
     if (document.body.classList.contains('template-cart')) renderCartPage();
     var builder = document.querySelector('[data-bundle-builder]');
