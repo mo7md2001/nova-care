@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#14532d">
+    <link rel="canonical" href="https://mo7md2001.github.io/nova-care/ar/collections/conditioner/"><title>
+      بلسم · NOVA CARE</title><script>window.NOVA_CARE = {"locale": "ar", "dir": "rtl", "base": "/nova-care/ar/", "cartUrl": "/nova-care/ar/cart/", "altUrl": "/nova-care/ar/", "products": {"variant-silk-repair-shampoo": {"title": "شامبو إصلاح الحرير", "price": 32.0, "url": "/nova-care/ar/products/silk-repair-shampoo/", "image": "/nova-care/assets/img/product-silk-repair-shampoo.svg"}, "variant-scalp-balance-shampoo": {"title": "شامبو توازن فروة الرأس", "price": 28.0, "url": "/nova-care/ar/products/scalp-balance-shampoo/", "image": "/nova-care/assets/img/product-scalp-balance-shampoo.svg"}, "variant-hydra-silk-conditioner": {"title": "بلسم الترطيب الحريري", "price": 34.0, "url": "/nova-care/ar/products/hydra-silk-conditioner/", "image": "/nova-care/assets/img/product-hydra-silk-conditioner.svg"}, "variant-bond-rescue-conditioner": {"title": "بلسم إنقاذ الروابط", "price": 36.0, "url": "/nova-care/ar/products/bond-rescue-conditioner/", "image": "/nova-care/assets/img/product-bond-rescue-conditioner.svg"}, "variant-argan-repair-mask": {"title": "قناع إصلاح الأرغان", "price": 42.0, "url": "/nova-care/ar/products/argan-repair-mask/", "image": "/nova-care/assets/img/product-argan-repair-mask.svg"}, "variant-protein-bond-treatment": {"title": "علاج البروتين للروابط", "price": 45.0, "url": "/nova-care/ar/products/protein-bond-treatment/", "image": "/nova-care/assets/img/product-protein-bond-treatment.svg"}, "variant-growth-serum": {"title": "سيروم النمو", "price": 54.0, "url": "/nova-care/ar/products/growth-serum/", "image": "/nova-care/assets/img/product-growth-serum.svg"}, "variant-shine-oil-elixir": {"title": "إكسير لمعان الزيت", "price": 38.0, "url": "/nova-care/ar/products/shine-oil-elixir/", "image": "/nova-care/assets/img/product-shine-oil-elixir.svg"}}, "str": {"cartCount": "السلة ({{ count }})", "cartTitle": "سلة المشتريات", "cartEmpty": "سلة المشتريات فارغة حالياً.", "subtotal": "الإجمالي الفرعي", "update": "تحديث السلة", "checkout": "إتمام الطلب", "colProduct": "المنتج", "colQty": "الكمية", "colTotal": "الإجمالي", "continue": "متابعة التسوق", "addToCart": "أضف إلى السلة", "added": "أُضيف إلى السلة", "bundleAdded": "أُضيفت الباقة إلى السلة", "discount": "خصم الباقة", "total": "الإجمالي", "checkoutNote": "إتمام الطلب يعمل على Shopify. هذه صفحة سلة الثيم مع بيانات تجريبية، ولا يتم إنشاء طلب.", "formNote": "هذا النموذج جزء من الثيم. الإرسال يحتاج Shopify.", "langLabel": "English", "remove": "إزالة"}};</script>
+    <style>
+/* Demo shell styles. Not part of the Shopify theme: this is the notice bar, the
+   language switch and the sample-cart UI that the shim adds around it. */
+.nc-demo {
+  background: #0f172a;
+  color: #e8eef7;
+  font: 400 0.82rem/1.45 Inter, "Noto Sans Arabic", Arial, sans-serif;
+  padding: .5rem 0;
+}
+.nc-demo__inner {
+  width: min(1200px, calc(100% - 2rem));
+  margin-inline: auto;
+  display: flex;
+  gap: .7rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.nc-demo__tag {
+  flex: 0 0 auto;
+  background: #14532d;
+  color: #f7f1e3;
+  border-radius: 999px;
+  padding: .1rem .55rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  font-size: .7rem;
+}
+.nc-demo p { margin: 0; opacity: .92; }
+
+.nc-lang {
+  border: 1px solid var(--color-border, #e2e8f0);
+  border-radius: 999px;
+  padding: .15rem .6rem;
+  font-weight: 600;
+  color: var(--color-primary, #14532d);
+  white-space: nowrap;
+}
+
+.nc-toast {
+  position: fixed;
+  inset-block-end: 1.2rem;
+  inset-inline-end: 1.2rem;
+  background: #14532d;
+  color: #f7f1e3;
+  padding: .7rem 1.1rem;
+  border-radius: 12px;
+  font: 600 0.9rem/1.3 Inter, "Noto Sans Arabic", Arial, sans-serif;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, .25);
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity .18s ease, transform .18s ease;
+  z-index: 60;
+  pointer-events: none;
+}
+.nc-toast.is-on { opacity: 1; transform: translateY(0); }
+
+.nc-note {
+  color: var(--color-muted, #475569);
+  font-size: .92rem;
+  margin-top: .8rem;
+}
+.nc-cart-discount td { color: #166534; }
+.nc-remove {
+  background: none;
+  border: 0;
+  color: var(--color-muted, #475569);
+  text-decoration: underline;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+}
+html[dir="rtl"] .nc-demo__inner { text-align: right; }
+
+    </style>
+
+    <style>
+:root {
+  --color-primary: #14532d;
+  --color-primary-2: #1f7a46;
+  --color-text: #0f172a;
+  --color-muted: #475569;
+  --color-bg: #ffffff;
+  --color-surface: #f8fafc;
+  --color-border: #e2e8f0;
+  --radius: 14px;
+  --space: 1rem;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, "Noto Sans Arabic", Arial, sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.6;
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; height: auto; display: block; }
+
+.page-width {
+  width: min(1200px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.section-block { padding: 3.5rem 0; }
+.section-alt { background: var(--color-surface); }
+.section-heading { display: flex; justify-content: space-between; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+.eyebrow { color: var(--color-primary); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .78rem; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .75rem 1.15rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-primary);
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn:hover { background: var(--color-primary-2); }
+.btn--ghost,
+.btn--secondary {
+  background: transparent;
+  color: var(--color-primary);
+}
+.btn[disabled] { opacity: .45; cursor: not-allowed; }
+
+.skip-link {
+  position: absolute;
+  top: -40px;
+  inset-inline-start: 0;
+  background: #111;
+  color: #fff;
+  padding: .5rem .8rem;
+  z-index: 999;
+}
+.skip-link:focus { top: 0; }
+
+.site-header { border-bottom: 1px solid var(--color-border); background: #fff; position: sticky; top: 0; z-index: 20; }
+.site-header__inner { min-height: 74px; display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; align-items: center; }
+.site-header__logo { font-size: 1.2rem; font-weight: 800; }
+.logo-image { max-height: 48px; width: auto; }
+.site-nav { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.site-nav__link { font-weight: 500; color: var(--color-muted); }
+.site-header__actions { display: flex; gap: .9rem; font-size: .95rem; }
+
+.announcement-bar {
+  background: var(--bar-bg);
+  color: var(--bar-color);
+  text-align: center;
+  padding: .55rem 0;
+  font-size: .92rem;
+}
+
+.hero-banner__grid,
+.story-grid,
+.product-main {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: center;
+}
+.hero-banner__buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+.hero-placeholder { min-height: 320px; border: 1px dashed var(--color-border); border-radius: var(--radius); display: grid; place-items: center; color: var(--color-muted); }
+
+.product-grid,
+.category-grid,
+.benefits-grid,
+.bundle-grid,
+.science-grid,
+.testimonials-grid {
+  display: grid;
+  gap: 1rem;
+}
+.product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.category-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.benefits-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.bundle-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.science-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.testimonials-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.product-card,
+.category-card,
+.bundle-card,
+.science-card,
+.testimonial,
+.benefit,
+.faq-item,
+.promo-box {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+.product-card__media { position: relative; display: block; }
+.product-card__img { aspect-ratio: 1/1; object-fit: cover; border-radius: var(--radius) var(--radius) 0 0; }
+.product-card__content { padding: .85rem; }
+.product-card__title { margin: 0 0 .35rem; font-size: 1rem; }
+.product-card__placeholder { aspect-ratio: 1/1; display: grid; place-items: center; color: var(--color-muted); background: #f1f5f9; }
+.badge { display: inline-block; background: #dcfce7; color: #166534; padding: .2rem .5rem; border-radius: 999px; font-size: .75rem; font-weight: 700; }
+.price-wrap { display: flex; gap: .5rem; align-items: center; margin-bottom: .5rem; }
+.price-sale { color: #b91c1c; font-weight: 700; }
+.price-compare { text-decoration: line-through; color: var(--color-muted); }
+.price-regular { font-weight: 700; }
+
+.category-card img { border-radius: var(--radius) var(--radius) 0 0; aspect-ratio: 16/10; object-fit: cover; }
+.category-card div,
+.bundle-card__body,
+.science-card,
+.testimonial,
+.benefit,
+.promo-box,
+.page-content { padding: 1rem; }
+
+.benefit-icon svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.bundle-levels { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1rem; }
+.bundle-levels span { background: #f1f5f9; padding: .35rem .7rem; border-radius: 999px; }
+.bundle-items { display: grid; gap: .6rem; margin-bottom: 1rem; }
+.bundle-item { border: 1px solid var(--color-border); border-radius: 12px; padding: .75rem; display: flex; justify-content: space-between; align-items: center; gap: .75rem; }
+.bundle-item__checkbox { width: 18px; height: 18px; }
+.bundle-summary { border-top: 1px solid var(--color-border); padding-top: .75rem; }
+
+.newsletter-strip { background: var(--color-primary); color: #fff; padding: 2rem 0; }
+.newsletter-strip__inner { display: grid; grid-template-columns: 1.2fr 1fr; gap: 1rem; align-items: center; }
+.newsletter-form { display: flex; gap: .6rem; }
+.newsletter-form input { flex: 1; border: 0; border-radius: 999px; padding: .75rem 1rem; }
+.newsletter-form .btn { border-color: #fff; }
+
+.site-footer { background: #0f172a; color: #dbeafe; padding-top: 2.5rem; }
+.site-footer__grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 1.2rem; padding-bottom: 1.2rem; }
+.site-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; }
+.site-footer a { color: #dbeafe; }
+.site-footer__bottom { border-top: 1px solid rgba(255,255,255,.15); padding: 1rem 0; }
+
+.qty-selector { display: inline-flex; align-items: center; border: 1px solid var(--color-border); border-radius: 999px; overflow: hidden; margin-bottom: .8rem; }
+.qty-btn { border: 0; background: #fff; padding: .4rem .8rem; cursor: pointer; }
+.qty-selector input { border: 0; width: 56px; text-align: center; }
+
+.cart-table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+.cart-table th,
+.cart-table td { border-bottom: 1px solid var(--color-border); padding: .7rem; text-align: start; }
+.cart-summary { display: flex; justify-content: space-between; align-items: center; gap: .8rem; flex-wrap: wrap; }
+.cart-actions { display: flex; gap: .6rem; }
+
+@media (max-width: 1024px) {
+  .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .category-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bundle-grid,
+  .testimonials-grid,
+  .science-grid,
+  .benefits-grid,
+  .site-footer__grid,
+  .newsletter-strip__inner,
+  .hero-banner__grid,
+  .story-grid,
+  .product-main { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .site-header__inner { grid-template-columns: 1fr; padding: .7rem 0; }
+  .site-nav { justify-content: flex-start; overflow-x: auto; white-space: nowrap; }
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .section-block { padding: 2.4rem 0; }
+}
+
+    </style>
+    <style>
+.rating-inline {
+  display: inline-flex;
+  gap: .45rem;
+  align-items: center;
+  font-size: .9rem;
+}
+.stars {
+  color: #eab308;
+  letter-spacing: .08em;
+}
+.rating-text {
+  color: var(--color-muted);
+}
+
+.faq-list {
+  display: grid;
+  gap: .65rem;
+}
+.faq-item summary {
+  cursor: pointer;
+  padding: .9rem 1rem;
+  font-weight: 600;
+}
+.faq-answer {
+  padding: 0 1rem 1rem;
+  color: var(--color-muted);
+}
+
+.contact-form,
+.quick-add-form {
+  display: grid;
+  gap: .7rem;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: .7rem .8rem;
+  font: inherit;
+}
+
+    </style>
+    
+      <style>
+html[dir="rtl"] body {
+  text-align: right;
+}
+
+html[dir="rtl"] .site-header__actions,
+html[dir="rtl"] .hero-banner__buttons,
+html[dir="rtl"] .cart-actions,
+html[dir="rtl"] .bundle-levels,
+html[dir="rtl"] .newsletter-form {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .site-nav {
+  justify-content: center;
+}
+
+html[dir="rtl"] .price-wrap,
+html[dir="rtl"] .rating-inline,
+html[dir="rtl"] .bundle-item {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .cart-table th,
+html[dir="rtl"] .cart-table td {
+  text-align: right;
+}
+
+    </style>
+    
+
+    <script>
+class QuantityInput extends HTMLElement {
+  connectedCallback() {
+    const targetId = this.dataset.target;
+    const input = document.getElementById(targetId);
+    if (!input) return;
+
+    this.addEventListener('click', (event) => {
+      const button = event.target.closest('.qty-btn');
+      if (!button) return;
+      event.preventDefault();
+
+      const action = button.dataset.action;
+      const current = Number(input.value || 1);
+      if (action === 'increase') input.value = current + 1;
+      if (action === 'decrease' && current > 1) input.value = current - 1;
+    });
+  }
+}
+
+if (!customElements.get('quantity-input')) {
+  customElements.define('quantity-input', QuantityInput);
+}
+
+    </script>
+    <script>
+document.addEventListener('DOMContentLoaded', () => {
+  const builders = document.querySelectorAll('[data-bundle-builder]');
+  builders.forEach((builder) => {
+    const checkboxes = builder.querySelectorAll('.bundle-item__checkbox');
+    const countNode = builder.querySelector('[data-selected-count]');
+    const totalNode = builder.querySelector('[data-bundle-total]');
+
+    const parsePrice = (value) => {
+      const clean = String(value).replace(/[^\d.]/g, '');
+      return Number(clean || 0);
+    };
+
+    const update = () => {
+      let count = 0;
+      let total = 0;
+      checkboxes.forEach((box) => {
+        if (box.checked) {
+          count += 1;
+          total += parsePrice(box.dataset.price);
+        }
+      });
+
+      let discount = 0;
+      if (count >= 5) discount = 0.30;
+      else if (count >= 4) discount = 0.25;
+      else if (count >= 3) discount = 0.20;
+
+      const discountedTotal = total - total * discount;
+      if (countNode) countNode.textContent = String(count);
+      if (totalNode) totalNode.textContent = discountedTotal.toFixed(2);
+    };
+
+    checkboxes.forEach((box) => box.addEventListener('change', update));
+    update();
+  });
+});
+
+    </script>
+      <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxNDUzMmQiLz48dGV4dCB4PSIzMiIgeT0iNDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjMwIiBmaWxsPSIjZjdmMWUzIj5OPC90ZXh0Pjwvc3ZnPg==">
+  </head>
+  <body class="template-collection">
+<div class="nc-demo" role="note"><div class="nc-demo__inner"><span class="nc-demo__tag">عرض</span><p>هذا عرض لثيم NOVA CARE مبني على Liquid مع ملفات التنسيق الخاصة به وبيانات تجريبية. ليس متجر Shopify حقيقياً: السلة وإتمام الطلب يحتاجان Shopify.</p></div></div>
+
+    <a class="skip-link" href="#MainContent">الانتقال إلى المحتوى</a>
+
+    <div class="announcement-bar" style="--bar-bg: #0f172a; --bar-color: #ffffff;">
+    <div class="page-width">
+      <p>اشترِ ٢ واحصل على ١ مجاناً · شحن مجاني فوق ٦٠ دولاراً</p>
+    </div>
+  </div>
+    <header class="site-header">
+  <div class="page-width site-header__inner">
+    <a class="site-header__logo" href="/nova-care/ar/"><span>NOVA CARE</span></a>
+
+    <nav class="site-nav" aria-label="Main menu"><a href="/nova-care/ar/" class="site-nav__link">الرئيسية</a><a href="/nova-care/ar/collections/all/" class="site-nav__link">تسوق الكل</a><a href="/nova-care/ar/collections/shampoo/" class="site-nav__link">شامبو</a><a href="/nova-care/ar/collections/conditioner/" class="site-nav__link">بلسم</a><a href="/nova-care/ar/collections/treatments/" class="site-nav__link">علاجات وأقنعة</a><a href="/nova-care/ar/collections/serums/" class="site-nav__link">سيروم وزيوت</a><a href="/nova-care/ar/#section-builder" class="site-nav__link">الباقات</a><a href="/nova-care/ar/contact/" class="site-nav__link">تواصل</a></nav>
+
+    <div class="site-header__actions">
+      <a href="/nova-care/ar/search/" aria-label="Search">بحث</a>
+      <a href="/nova-care/ar/cart/" aria-label="Cart">السلة (0)</a>
+    </div>
+  </div>
+</header>
+
+
+
+
+    <main id="MainContent" class="content-for-layout" role="main" tabindex="-1">
+      <div class="shopify-section" id="section-main"><section class="section-block">
+  <div class="page-width">
+    <h1>بلسم</h1><div class="rte"><p>ترطيب خفيف وإغلاق لطبقة الشعرة.</p></div><div class="product-grid"><article class="product-card">
+  <a href="/nova-care/ar/products/hydra-silk-conditioner/" class="product-card__media"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgODAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCIgZmlsbD0iI2Y3ZjFlMyIvPjxlbGxpcHNlIGN4PSI0MDAiIGN5PSI3MDAiIHJ4PSIxNTAiIHJ5PSIxOCIgZmlsbD0iIzBkM2EyMCIgb3BhY2l0eT0iMC4zNSIvPjxyZWN0IHg9IjM1NiIgeT0iMTUwIiB3aWR0aD0iODgiIGhlaWdodD0iNDYiIHJ4PSIxMCIgZmlsbD0iIzBkM2EyMCIvPjxwYXRoIGQ9Ik0zMzAgMjIwIHEwLTI2IDI2LTI2IGg4OCBxMjYgMCAyNiAyNiB2MzUyIHEwIDI2LTI2IDI2IEgzNTYgcS0yNiAwLTI2LTI2IHoiIGZpbGw9IiMxNDUzMmQiLz48cGF0aCBkPSJNMzMwIDI0MCBxMC0yMCAyMi0yMCBoMjIgdjM5NiBoLTE4IHEtMjYgMC0yNi0yNiB6IiBmaWxsPSIjMmE4YTU1IiBvcGFjaXR5PSIwLjQ1Ii8+PHJlY3QgeD0iMzQ2IiB5PSIzMzAiIHdpZHRoPSIxMDgiIGhlaWdodD0iMTcwIiByeD0iMTAiIGZpbGw9IiNmN2YxZTMiLz48dGV4dCB4PSI0MDAiIHk9IjM5MC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC1zaXplPSIyNCIgbGV0dGVyLXNwYWNpbmc9IjIiIGZpbGw9IiMxNDUzMmQiPkhZRFJBPC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iNDE2LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjI0IiBsZXR0ZXItc3BhY2luZz0iMiIgZmlsbD0iIzE0NTMyZCI+U0lMSzwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjQ1MC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGxldHRlci1zcGFjaW5nPSIzIiBmaWxsPSIjMTQ1MzJkIiBvcGFjaXR5PSIwLjc1Ij5OT1ZBIENBUkU8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSI3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMzAiIGxldHRlci1zcGFjaW5nPSIxMCIgZmlsbD0iIzE0NTMyZCI+Tk9WQSBDQVJFPC90ZXh0Pjwvc3ZnPg==" alt="بلسم الترطيب الحريري" width="800" height="800" loading="lazy" class="product-card__img"></a>
+  <div class="product-card__content">
+    <h3 class="product-card__title"><a href="/nova-care/ar/products/hydra-silk-conditioner/">بلسم الترطيب الحريري</a></h3>
+    <div class="price-wrap"><span class="price-regular">$34.00</span></div>
+</div>
+</article>
+<article class="product-card">
+  <a href="/nova-care/ar/products/bond-rescue-conditioner/" class="product-card__media"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgODAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCIgcm9sZT0iaW1nIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCIgZmlsbD0iI2Y3ZjFlMyIvPjxlbGxpcHNlIGN4PSI0MDAiIGN5PSI3MDAiIHJ4PSIxNTAiIHJ5PSIxOCIgZmlsbD0iIzBkM2EyMCIgb3BhY2l0eT0iMC4zNSIvPjxyZWN0IHg9IjM1NiIgeT0iMTUwIiB3aWR0aD0iODgiIGhlaWdodD0iNDYiIHJ4PSIxMCIgZmlsbD0iIzBkM2EyMCIvPjxwYXRoIGQ9Ik0zMzAgMjIwIHEwLTI2IDI2LTI2IGg4OCBxMjYgMCAyNiAyNiB2MzUyIHEwIDI2LTI2IDI2IEgzNTYgcS0yNiAwLTI2LTI2IHoiIGZpbGw9IiMxNDUzMmQiLz48cGF0aCBkPSJNMzMwIDI0MCBxMC0yMCAyMi0yMCBoMjIgdjM5NiBoLTE4IHEtMjYgMC0yNi0yNiB6IiBmaWxsPSIjMmE4YTU1IiBvcGFjaXR5PSIwLjQ1Ii8+PHJlY3QgeD0iMzQ2IiB5PSIzMzAiIHdpZHRoPSIxMDgiIGhlaWdodD0iMTcwIiByeD0iMTAiIGZpbGw9IiNmN2YxZTMiLz48dGV4dCB4PSI0MDAiIHk9IjM5MC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC1zaXplPSIyNCIgbGV0dGVyLXNwYWNpbmc9IjIiIGZpbGw9IiMxNDUzMmQiPkJPTkQ8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSI0MTYuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGxldHRlci1zcGFjaW5nPSIyIiBmaWxsPSIjMTQ1MzJkIj5SRVNDVUU8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSI0NTAuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkhlbHZldGljYSxBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBsZXR0ZXItc3BhY2luZz0iMyIgZmlsbD0iIzE0NTMyZCIgb3BhY2l0eT0iMC43NSI+Tk9WQSBDQVJFPC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iNzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjMwIiBsZXR0ZXItc3BhY2luZz0iMTAiIGZpbGw9IiMxNDUzMmQiPk5PVkEgQ0FSRTwvdGV4dD48L3N2Zz4=" alt="بلسم إنقاذ الروابط" width="800" height="800" loading="lazy" class="product-card__img"></a>
+  <div class="product-card__content">
+    <h3 class="product-card__title"><a href="/nova-care/ar/products/bond-rescue-conditioner/">بلسم إنقاذ الروابط</a></h3>
+    <div class="price-wrap"><span class="price-regular">$36.00</span></div>
+</div>
+</article>
+</div>
+  </div>
+</section>
+
+
+</div>
+    </main>
+
+    <section class="newsletter-strip">
+  <div class="page-width newsletter-strip__inner">
+    <div>
+      <h3>احصل على العروض ونصائح الروتين</h3>
+      <p>اشترك لتصلك الإطلاقات وخصومات الباقات الحصرية.</p>
+    </div><form method="post" action="#" data-demo-form="customer" class="newsletter-form"><input type="hidden" name="contact[tags]" value="newsletter">
+      <input type="email" name="contact[email]" required placeholder="أدخل بريدك الإلكتروني">
+      <button type="submit" class="btn">اشترك</button></form></div>
+</section>
+
+
+
+    <footer class="site-footer">
+  <div class="page-width site-footer__grid">
+    <div>
+      <h4>NOVA CARE</h4>
+      <p>عناية بالشعر مستوحاة من العلم، تُصنع بدفعات صغيرة وتُشحن من القاهرة.</p>
+    </div>
+    <div>
+      <h5>روابط سريعة</h5>
+      <ul><li><a href="/nova-care/ar/collections/all/">تسوق الكل</a></li><li><a href="/nova-care/ar/#section-builder">الباقات</a></li><li><a href="/nova-care/ar/contact/">تواصل</a></li></ul>
+    </div>
+    <div>
+      <h5>تواصل معنا</h5>
+      <p>support@novacare.example</p>
+      <p>+20 100 000 0000</p>
+    </div>
+  </div>
+  <div class="page-width site-footer__bottom">
+    <small>© 2026 NOVA CARE. جميع الحقوق محفوظة.</small>
+  </div>
+</footer>
+
+
+
+      <script>
+/* Storefront shim for the NOVA CARE demo.
+   The theme is a Shopify theme: cart, checkout, forms and locale switching normally
+   come from Shopify's runtime. This file stands in for that runtime with a local
+   sample cart so the pages can be clicked through. It does not place orders. */
+(function () {
+  var CFG = window.NOVA_CARE || {};
+  var S = CFG.str || {};
+  var KEY = 'nova-care-cart-v1';
+
+  function money(n) { return '$' + (Math.round(n * 100) / 100).toFixed(2); }
+
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY)) || { items: [], discountPercent: 0 }; }
+    catch (e) { return { items: [], discountPercent: 0 }; }
+  }
+  function save(cart) { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {} }
+  function count(cart) { return cart.items.reduce(function (n, i) { return n + i.qty; }, 0); }
+  function subtotal(cart) { return cart.items.reduce(function (n, i) { return n + i.price * i.qty; }, 0); }
+
+  function toast(msg) {
+    var el = document.querySelector('.nc-toast');
+    if (!el) { el = document.createElement('div'); el.className = 'nc-toast'; document.body.appendChild(el); }
+    el.textContent = msg;
+    el.classList.add('is-on');
+    clearTimeout(el._t);
+    el._t = setTimeout(function () { el.classList.remove('is-on'); }, 2400);
+  }
+
+  function updateHeader(cart) {
+    var link = document.querySelector('.site-header__actions a[aria-label="Cart"]');
+    if (link && S.cartCount) link.textContent = S.cartCount.replace(/\{\{\s*count\s*\}\}/, count(cart));
+  }
+
+  function addLine(cart, id, qty) {
+    var meta = (CFG.products || {})[id];
+    if (!meta) return false;
+    var line = cart.items.filter(function (i) { return i.id === id; })[0];
+    if (line) line.qty += qty;
+    else cart.items.push({ id: id, title: meta.title, price: meta.price, url: meta.url, image: meta.image, qty: qty });
+    return true;
+  }
+
+  function injectLang() {
+    var actions = document.querySelector('.site-header__actions');
+    if (!actions || !S.langLabel || !CFG.altUrl) return;
+    if (actions.querySelector('.nc-lang')) return;
+    var a = document.createElement('a');
+    a.className = 'nc-lang';
+    a.href = CFG.altUrl;
+    a.textContent = S.langLabel;
+    a.setAttribute('lang', CFG.locale === 'en' ? 'ar' : 'en');
+    actions.insertBefore(a, actions.firstChild);
+  }
+
+  function renderCartPage() {
+    var host = document.querySelector('#section-main .page-width');
+    if (!host) return;
+    var cart = load();
+    if (!cart.items.length) {
+      host.innerHTML = '<h1>' + S.cartTitle + '</h1><p>' + S.cartEmpty + '</p>' +
+        '<a href="' + CFG.base + 'collections/all/" class="btn">' + S.continue + '</a>';
+      return;
+    }
+    var sub = subtotal(cart);
+    var disc = cart.discountPercent ? sub * cart.discountPercent / 100 : 0;
+    var rows = cart.items.map(function (i) {
+      return '<tr data-line="' + i.id + '">' +
+        '<td><a href="' + i.url + '">' + i.title + '</a><br>' +
+        '<button type="button" class="nc-remove" data-remove="' + i.id + '">' + (S.remove || 'Remove') + '</button></td>' +
+        '<td><input type="number" min="0" value="' + i.qty + '" data-qty="' + i.id + '"></td>' +
+        '<td>' + money(i.price * i.qty) + '</td></tr>';
+    }).join('');
+    var discRow = disc ? '<tr class="nc-cart-discount"><td colspan="2">' + S.discount + ' (' + cart.discountPercent + '%)</td><td>-' + money(disc) + '</td></tr>' : '';
+    host.innerHTML = '<h1>' + S.cartTitle + '</h1>' +
+      '<table class="cart-table"><thead><tr><th>' + S.colProduct + '</th><th>' + S.colQty + '</th><th>' + S.colTotal + '</th></tr></thead>' +
+      '<tbody>' + rows + discRow + '</tbody></table>' +
+      '<div class="cart-summary"><strong>' + S.total + ': ' + money(sub - disc) + '</strong>' +
+      '<div class="cart-actions"><button type="button" class="btn btn--ghost" data-cart-update>' + S.update + '</button>' +
+      '<button type="button" class="btn" data-cart-checkout>' + S.checkout + '</button></div></div>' +
+      '<p class="nc-note" data-cart-note></p>';
+
+    host.querySelectorAll('[data-qty]').forEach(function (inp) {
+      inp.addEventListener('change', function () {
+        var id = inp.getAttribute('data-qty');
+        var c = load();
+        c.items = c.items.map(function (i) {
+          if (i.id === id) i.qty = Math.max(0, parseInt(inp.value, 10) || 0);
+          return i;
+        }).filter(function (i) { return i.qty > 0; });
+        save(c); updateHeader(c); renderCartPage();
+      });
+    });
+    host.querySelectorAll('[data-remove]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var id = b.getAttribute('data-remove');
+        var c = load();
+        c.items = c.items.filter(function (i) { return i.id !== id; });
+        if (!c.items.length) c.discountPercent = 0;
+        save(c); updateHeader(c); renderCartPage();
+      });
+    });
+    var upd = host.querySelector('[data-cart-update]');
+    if (upd) upd.addEventListener('click', function () { renderCartPage(); });
+    var co = host.querySelector('[data-cart-checkout]');
+    if (co) co.addEventListener('click', function () {
+      var note = host.querySelector('[data-cart-note]');
+      if (note) note.textContent = S.checkoutNote;
+    });
+  }
+
+  document.addEventListener('submit', function (e) {
+    var form = e.target;
+    if (form.matches('form[data-demo-form="product"], form.quick-add-form')) {
+      e.preventDefault();
+      var idInput = form.querySelector('input[name="id"]');
+      var qtyInput = form.querySelector('input[name="quantity"]');
+      var qty = qtyInput ? Math.max(1, parseInt(qtyInput.value, 10) || 1) : 1;
+      var cart = load();
+      if (idInput && addLine(cart, idInput.value, qty)) {
+        save(cart); updateHeader(cart); toast(S.added);
+        if (document.body.classList.contains('template-cart')) renderCartPage();
+      }
+      return;
+    }
+    if (form.matches('form[data-demo-form="contact"], form[data-demo-form="customer"]')) {
+      e.preventDefault();
+      var note = form.parentNode.querySelector('.nc-form-note');
+      if (!note) {
+        note = document.createElement('p');
+        note.className = 'nc-note nc-form-note';
+        form.parentNode.insertBefore(note, form.nextSibling);
+      }
+      note.textContent = S.formNote;
+    }
+  });
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-bundle-builder] .bundle-summary .btn');
+    if (!btn) return;
+    var builder = btn.closest('[data-bundle-builder]');
+    var boxes = Array.prototype.slice.call(builder.querySelectorAll('.bundle-item__checkbox'));
+    var picked = boxes.filter(function (b) { return b.checked; });
+    if (!picked.length) return;
+    var percent = picked.length >= 5 ? 30 : picked.length >= 4 ? 25 : picked.length >= 3 ? 20 : 0;
+    var cart = load();
+    picked.forEach(function (box) {
+      var label = box.parentNode.querySelector('span');
+      var id = 'bundle-' + (label ? label.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-') : 'item');
+      var price = parseFloat(String(box.dataset.price || '').replace(/[^\d.]/g, '')) || 0;
+      var meta = { title: label ? label.textContent.trim() : 'Bundle item', price: price, url: CFG.cartUrl, image: '' };
+      CFG.products = CFG.products || {};
+      CFG.products[id] = meta;
+      addLine(cart, id, 1);
+    });
+    cart.discountPercent = Math.max(cart.discountPercent || 0, percent);
+    save(cart); updateHeader(cart);
+    toast(S.bundleAdded + (percent ? ' · ' + percent + '%' : ''));
+    if (document.body.classList.contains('template-cart')) renderCartPage();
+  });
+
+  function fixBundleTotal() {
+    var node = document.querySelector('[data-bundle-total]');
+    if (!node) return;
+    var v = String(node.textContent || '').trim();
+    if (v && v.charAt(0) !== '$') node.textContent = '$' + v;
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    injectLang();
+    updateHeader(load());
+    if (document.body.classList.contains('template-cart')) renderCartPage();
+    var builder = document.querySelector('[data-bundle-builder]');
+    if (builder) {
+      builder.addEventListener('change', function () { setTimeout(fixBundleTotal, 0); });
+      fixBundleTotal();
+    }
+  });
+})();
+
+    </script>
+  </body>
+</html>
